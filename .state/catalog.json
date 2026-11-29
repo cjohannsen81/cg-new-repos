@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-11-28T20:42:19.962488+00:00",
+  "last_run": "2026-11-29T21:06:41.369029+00:00",
   "seen": {
     "access-log-exporter": "",
     "access-log-exporter-fips": "",
@@ -2489,9 +2489,11 @@
     "openstack-kolla-toolbox-fips": "",
     "openstack-libvirt-oshelm": "",
     "openstack-manila-oshelm": "",
+    "openstack-manila-oshelm-fips": "",
     "openstack-mariadb-oshelm": "",
     "openstack-mariadb-oshelm-fips": "",
     "openstack-neutron-oshelm": "",
+    "openstack-neutron-oshelm-fips": "",
     "openstack-nova-api-kolla": "",
     "openstack-nova-compute-kolla": "",
     "openstack-nova-conductor-kolla": "",
