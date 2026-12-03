@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-02T11:31:04.303697+00:00",
+  "last_run": "2026-12-03T15:33:26.955150+00:00",
   "seen": {
     "access-log-exporter": "",
     "access-log-exporter-fips": "",
@@ -8,6 +8,7 @@
     "actions-runner": "",
     "activemq-artemis-operator": "",
     "activemq-artemis-operator-fips": "",
+    "adb": "",
     "adc": "",
     "adc-iamguarded": "",
     "adminer": "",
@@ -1768,6 +1769,7 @@
     "kibana-iamguarded-fips": "",
     "kine": "",
     "klipper-helm": "",
+    "klipper-lb": "",
     "kmcp-controller": "",
     "kmcp-controller-fips": "",
     "knative-eventing-channel-controller": "",
