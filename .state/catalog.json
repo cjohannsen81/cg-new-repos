@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-04T21:18:50.211004+00:00",
+  "last_run": "2026-12-06T21:02:55.371368+00:00",
   "seen": {
     "access-log-exporter": "",
     "access-log-exporter-fips": "",
@@ -60,6 +60,8 @@
     "amazon-k8s-cni-fips": "",
     "amazon-k8s-cni-init": "",
     "amazon-k8s-cni-init-fips": "",
+    "angie": "",
+    "angie-fips": "",
     "ansible": "",
     "ansible-operator": "",
     "ansible-operator-fips": "",
@@ -1040,6 +1042,7 @@
     "cvat-ui": "",
     "cyberark-secrets-provider-for-k8s": "",
     "cyberark-secrets-provider-for-k8s-fips": "",
+    "cyberchef": "",
     "cyclops": "",
     "cyclops-fips": "",
     "cypress-base": "",
