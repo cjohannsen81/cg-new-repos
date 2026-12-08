@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-06T21:02:55.371368+00:00",
+  "last_run": "2026-12-08T02:44:39.758917+00:00",
   "seen": {
     "access-log-exporter": "",
     "access-log-exporter-fips": "",
@@ -1230,6 +1230,8 @@
     "external-secrets-fips": "",
     "fail2ban": "",
     "falco": "",
+    "falco-driver-loader": "",
+    "falco-driver-loader-fips": "",
     "falco-exporter": "",
     "falco-exporter-fips": "",
     "falco-fips": "",
@@ -1587,6 +1589,7 @@
     "istio-pilot-fips": "",
     "istio-proxy": "",
     "istio-proxy-fips": "",
+    "istio-proxy-openssl-fips": "",
     "istioctl": "",
     "istioctl-fips": "",
     "it-tools": "",
@@ -2481,6 +2484,7 @@
     "open-webui": "",
     "openai": "",
     "openbao": "",
+    "openbao-csi-provider": "",
     "openbao-csi-provider-fips": "",
     "openbao-fips": "",
     "openbao-k8s": "",
