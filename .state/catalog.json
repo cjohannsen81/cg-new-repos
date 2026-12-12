@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-11T06:20:42.548068+00:00",
+  "last_run": "2026-12-12T06:18:33.125935+00:00",
   "seen": {
     "access-log-exporter": "",
     "access-log-exporter-fips": "",
@@ -1094,11 +1094,14 @@
     "datadog-serverless-init": "",
     "datadog-serverless-init-fips": "",
     "datafusion": "",
+    "datahub-actions": "",
     "datahub-frontend-react": "",
     "datahub-gms": "",
     "datahub-gms-fips": "",
     "datahub-ingestion": "",
     "datahub-ingestion-fips": "",
+    "datahub-mae-consumer": "",
+    "datahub-mae-consumer-fips": "",
     "datahub-mce-consumer": "",
     "datahub-mce-consumer-fips": "",
     "datahub-upgrade": "",
